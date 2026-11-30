@@ -24,9 +24,9 @@ Follow the installation steps and point it at your music folder. If you don't ha
 ## Step four
 Download a mobile app to play this music on your phone. 
 
-> Jellyfin has its own app for this called ***FinAmp***. 
+> Jellyfin has its own app for this called ***FinAmp***. Note that this version does not come with radio access
 > Personally I wasn't the biggest fan of their interface and used their open source code to create my own version of the app called ***Camilla***. 
-> Naturally I prefer my own version, which has a spotify-style UI and radio integration using https://www.radio-browser.info/  API(another cool commmunity project). 
-> It doesn't really matter, at its core they're the same app (built by the lovely JelllyFin creators and open source contributors).
+> Naturally I prefer my own version, which has a spotify-style UI and radio integration using https://www.radio-browser.info/  API(another cool community project). 
+> It doesn't really matter, at its core they're the same app (built by the lovely FinAmp creators and open source contributors using JellyFin).
 
-When you first open the app it'll prompt you for a server address, and depending on your wifi it might even detect your server automatically, ***but that's not what you're looking for***. Instead, open tailscale on your computer and find the IP address associated with your computer, this is what you'll enter into that field. Give it a second and your server's name should show up, click on it and now you should see your library on the app! 
+When you first open the app it'll prompt you for a server address, and depending on your wifi it might even detect your server automatically, ***but that's not what you're looking for***. Instead, open tailscale on your computer and find the IP address associated with your computer, this is what you'll enter into that field. Give it a second and your server's name should show up, click on it and login using your jellyfin account, now you should see your library on the app!
