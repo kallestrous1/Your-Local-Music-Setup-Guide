@@ -25,7 +25,7 @@ Follow the installation steps and point it at your music folder. If you don't ha
 Download a mobile app to play this music on your phone. 
 
 > Jellyfin has its own app for this called ***FinAmp***. Note that this version does not come with radio access
-> Personally I wasn't the biggest fan of their interface and used their open source code to create my own version of the app called ***Camilla***. 
+> Personally I wasn't the biggest fan of their interface and used their open source code to create my own version of the app called . 
 > Naturally I prefer my own version, which has a spotify-style UI and radio integration using https://www.radio-browser.info/  API(another cool community project). 
 > It doesn't really matter, at its core they're the same app (built by the lovely FinAmp creators and open source contributors using JellyFin).
 
